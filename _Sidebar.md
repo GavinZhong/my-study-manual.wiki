@@ -1,4 +1,4 @@
 - Javascript
-    - [ES6](baidu.com)
+    - [ES6](https://github.com/GavinZhong/my-study-manual/wiki/Javascript)
     - bb
 - css
